@@ -19,3 +19,4 @@ Here is my text.
 
 Welcome to the Using-Wiki wiki!
 
+[A young star](a_young_star.jpg)
