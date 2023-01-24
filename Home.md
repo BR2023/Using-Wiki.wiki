@@ -19,4 +19,3 @@ Here is my text.
 
 Welcome to the Using-Wiki wiki!
 
-[a link](https://github.com/user/repo/blob/branch/other_file.md)
