@@ -18,3 +18,5 @@ Here is my text.
 ##### Heading 5
 
 Welcome to the Using-Wiki wiki!
+
+[a link](https://github.com/user/repo/blob/branch/other_file.md)
