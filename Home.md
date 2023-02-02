@@ -19,4 +19,4 @@ Here is my text.
 
 Welcome to the Using-Wiki wiki!
 
-[A Young Star](https://github.com/BR2023/Using-Wiki.git/a_young_star.jpg)
+[A Young Star](https://github.com/BR2023/Using-Wiki.wiki.git/a_young_star.jpg)
