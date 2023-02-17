@@ -1,6 +1,14 @@
+Welcome to the Using-Wiki wiki!
+
+The following is a template for headings (3 levels):
+
 # Heading 1
 
-Here is my text.
+## Heading 2
+
+### Heading 3
+
+The following is a template for a three-column and three-row table. Note: The pipe character needs to have space :-)
 
 | col1 | col2 | col3 |
 --- | --- | --- |
@@ -8,15 +16,6 @@ Here is my text.
 | col1 text | col2 text | col3 text |
 | col1 text | col2 text | col3 text |
 
-
-## Heading 2
-
-### Heading 3
-
-#### Heading 4
-
-##### Heading 5
-
-Welcome to the Using-Wiki wiki!
+The following is a nice image:
 
 [A Young Star](https://github.com/BR2023/Using-Wiki.wiki.git/a_young_star.jpg)
