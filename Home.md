@@ -19,3 +19,4 @@ The following is a template for a three-column and three-row table. Note: The pi
 The following is a nice image:
 
 [A Young Star](https://github.com/BR2023/Using-Wiki.wiki.git/a_young_star.jpg)
+[A Young Star](https://github.com/BR2023/Using-Wiki/blob/main/a_young_star.jpg)
