@@ -8,6 +8,7 @@ The following is a template for headings (3 levels):
 
 ### Heading 3
 
+
 The following is a template for a three-column and three-row table. Note: The pipe character needs to have space :-)
 
 | col1 | col2 | col3 |
@@ -17,6 +18,4 @@ The following is a template for a three-column and three-row table. Note: The pi
 | col1 text | col2 text | col3 text |
 
 The following is a nice image:
-
-[A Young Star](https://github.com/BR2023/Using-Wiki.wiki.git/a_young_star.jpg)
 [A Young Star](https://github.com/BR2023/Using-Wiki/blob/main/a_young_star.jpg)
