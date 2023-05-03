@@ -3,11 +3,11 @@ Welcome to the Using-Wiki wiki!
 The following is a template for headings (3 levels):
 
 # Heading 1
-
+This is heading 1 text.
 ## Heading 2
-
+This is heading 2 text.
 ### Heading 3
-
+This is heading 3 text.
 
 The following is a template for a three-column and three-row table. Note: The pipe character needs to have space :-)
 
