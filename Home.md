@@ -22,5 +22,5 @@ The following is a template for a three-column and three-row table. Note: The# #
 The following is a nice image:
 [A Young Star](https://github.com/BR2023/Using-Wiki/blob/main/a_young_star.jpg)
 
-The following is an email link:
-[babakxemail@yahoo.com](mailto:babakxemail@yahoo.com)
+The following is a link to my email address:
+[babakxgithub@gmail.com](mailto:babakxgithub@gmail.com)
