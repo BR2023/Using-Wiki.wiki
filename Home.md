@@ -1,6 +1,6 @@
 Welcome to the Using-Wiki wiki!
 
-The following is a template for headings (3 levels):
+The following is a template for headings (3 levels) that you can use in your markdown text:
 
 # Heading 1
 This is heading 1.
