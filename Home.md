@@ -3,8 +3,8 @@ Welcome to the Using-Wiki wiki!
 The following is a list of a few markups (i.e., for headings (3 levels), etc.) that you can use in your markdown text:
 
 # Table of Contents
-1.[My Topic Title](#My-Topic-Title)
-2.[My topic subtitle](#my-topic-subtitle)
+1. [My Topic Title](# Heading 1)
+2. [My topic subtitle](#my-topic-subtitle)
 
 # Heading 1
 This is heading 1.
