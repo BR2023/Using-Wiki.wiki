@@ -2,6 +2,10 @@ Welcome to the Using-Wiki wiki!
 
 The following is a list of a few markups (i.e., for headings (3 levels), etc.) that you can use in your markdown text:
 
+# Table of Contents
+1.[My Topic Title](#My-Topic-Title)
+2.[My topic subtitle](#my-topic-subtitle)
+
 # Heading 1
 This is heading 1.
 ## Heading 2
@@ -25,6 +29,3 @@ The following is a nice image:
 The following is a link to my email address:
 [babakxgithub@gmail.com](mailto:babakxgithub@gmail.com)
 
-# Table of Contents
-1.[My Topic Title](#My-Topic-Title)
-2.[My topic subtitle](#my-topic-subtitle)
