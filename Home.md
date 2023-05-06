@@ -32,7 +32,7 @@ The following is a link to my email address:
 
 The following is a link to my favorite music (pardon the unpredictable commercials). Can you name the composer?
 <div align="left">
-<a href="https://www.youtube.com/watch?v=_D0ZQPqeJkk">
+<a href="https://youtu.be/_D0ZQPqeJkk">
 </a>
 </div>
 
