@@ -24,8 +24,7 @@ The following is a template for a three-column and three-row table.
 | col1 text | col2 text | col3 text |
 | col1 text | col2 text | col3 text |
 
-Example:
-Tables in the wiki:
+Example of a two-column table in the wiki:
 
 | **Information type** | **Description** |
  --- | ---
