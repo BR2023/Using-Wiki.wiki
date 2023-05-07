@@ -1,9 +1,13 @@
 Welcome to the GitHub Wiki (Using Wiki) page. This page has a list of useful markups used in Markdown.
 
 # Table of Contents
-1. [My Topic Title](#Heading-1)
-2. [My topic subtitle](#Heading-2)
-3. [My topic subtitle](#Heading-3)
+1. [Heading 1](#Heading-1)
+2. [Heading 2](##Heading-2)
+3. [Heading 3](###Heading-3)
+4. [Table](#Table)
+5. [](#)
+6. [](#)
+7. [](#)
 
 # Heading 1
 This is heading 1.
@@ -12,6 +16,7 @@ This is heading 2.
 ### Heading 3
 This is heading 3.
 
+# Table
 The following is a template for a three-column and three-row table.
 
 | col1 | col2 | col3 |
