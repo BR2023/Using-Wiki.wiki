@@ -32,9 +32,18 @@ Example of a two-column table in the wiki:
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
+Lists
 * 1. 1. 1. 
 1. 
 1. 
+1.
+
+* This is the first bullet
+* This is the second bullet
+1. This step one
+1. This step two
+1. This step three
+* a.
 
 The following is the image of a young star:
 ![image](https://github.com/BR2023/Using-Wiki/blob/main/a_young_star.jpg)
