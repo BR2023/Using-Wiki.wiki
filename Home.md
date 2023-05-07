@@ -32,8 +32,9 @@ The following is a link to my email address:
 
 The following is a link to my favorite music (pardon the unpredictable commercials). Can you name the composer?
 <div align="left">
-<a href="https://youtu.be/_D0ZQPqeJkk">
-</a>
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
 </div>
 
 
