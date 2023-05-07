@@ -43,7 +43,8 @@ Lists
 1. This step one
 1. This step two
 1. This step three
-* a.
+*
+*
 
 The following is the image of a young star:
 ![image](https://github.com/BR2023/Using-Wiki/blob/main/a_young_star.jpg)
