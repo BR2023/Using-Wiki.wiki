@@ -24,6 +24,15 @@ The following is a template for a three-column and three-row table. Note: The# #
 | col1 text | col2 text | col3 text |
 | col1 text | col2 text | col3 text |
 
+Example:
+Tables in the wiki:
+
+| **Information type** | **Description** |
+ --- | ---
+| Concept | Use it to provide conceptual information, answering the question "What is this?" |
+| Task | Use it to provide instructional information, answering the question "How to do this?" |
+| Reference | Use it to provide additional information, such as a table with reference values, or additional information |
+
 The following is the image of a [A Young Star](https://github.com/BR2023/Using-Wiki/blob/main/a_young_star.jpg):
 ![image](https://github.com/BR2023/Using-Wiki/blob/main/a_young_star.jpg)
 
