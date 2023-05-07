@@ -7,7 +7,8 @@ Welcome to the GitHub Wiki (Using Wiki) page. This page has a list of useful mar
 4. [Table](#Table)
 5. [Lists](#Lists)
 6. [Image](#Image)
-7. [Video](#Video)
+7. [Email](#Email)
+8. [Video](#Video)
 
 # Heading 1
 This is heading 1.
@@ -44,14 +45,15 @@ Example of a two-column table in the wiki:
 * 1. 1. 1. 
 
 # Image
-The following is the image of a young star:
+The following is the syntax for including an image:
 ![image](https://github.com/BR2023/Using-Wiki/blob/main/a_young_star.jpg)
 
-The following is a link to my email address, in bold:
+#Email
+The following is the syntax for including a link to an email address, in bold:
 **[babakxgithub@gmail.com](mailto:babakxgithub@gmail.com)**
 
 # Video
-The following is a link to my favorite music (pardon the unpredictable commercials). Can you name the composer?
+The following is the syntax for including a video (pardon the unpredictable commercials). Can you name the composer?
 <div align="left">
       <a href="https://www.youtube.com/watch?v=94VklvCYx-s">
          <img src="https://img.youtube.com/vi/94VklvCYx-s/0.jpg" style="width:100%;">
