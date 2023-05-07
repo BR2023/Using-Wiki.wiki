@@ -24,8 +24,7 @@ The following is a template for a three-column and three-row table. Note: The# #
 | col1 text | col2 text | col3 text |
 | col1 text | col2 text | col3 text |
 
-The following is a nice image:
-[A Young Star](https://github.com/BR2023/Using-Wiki/blob/main/a_young_star.jpg)
+The following is the image of a [A Young Star](https://github.com/BR2023/Using-Wiki/blob/main/a_young_star.jpg):
 ![image](https://github.com/BR2023/Using-Wiki/blob/main/a_young_star.jpg)
 
 
