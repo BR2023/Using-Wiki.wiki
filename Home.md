@@ -14,7 +14,7 @@ This is heading 2.
 ### Heading 3
 This is heading 3.
 
-The following is a template for a three-column and three-row table. Note: The# ## ###  pipe character needs to have space :-)
+The following is a template for a three-column and three-row table.
 
 | col1 | col2 | col3 |
 --- | --- | --- |
