@@ -1,7 +1,5 @@
 Welcome to the GitHub Wiki (Using Wiki) page. This page has a list of useful markups used in Markdown.
 
-The following is a list of a few markups (i.e., for headings (3 levels), etc.) that you can use in your markdown text:
-
 # Table of Contents
 1. [My Topic Title](#Heading-1)
 2. [My topic subtitle](#Heading-2)
