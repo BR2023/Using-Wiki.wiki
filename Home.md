@@ -1,4 +1,5 @@
-Welcome to the GitHub Wiki (Using Wiki) page. This page has a list of useful markups used in Markdown.
+Welcome to the GitHub Wiki (Using Wiki) page.
+This page provides basic syntax used in a Markdown document.
 
 # Table of Contents
 1. [Heading 1](#Heading-1)
@@ -10,6 +11,7 @@ Welcome to the GitHub Wiki (Using Wiki) page. This page has a list of useful mar
 7. [Email](#Email)
 8. [Video](#Video)
 
+The following is the syntax for including headings (1-3)
 # Heading 1
 This is heading 1.
 ## Heading 2
@@ -19,6 +21,7 @@ This is heading 3.
 
 # Table
 The following is a template for a three-column and three-row table.
+The following is the syntax for including a
 
 | col1 | col2 | col3 |
 --- | --- | --- |
