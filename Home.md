@@ -35,7 +35,7 @@ Example of a two-column table in the wiki:
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-Lists
+# Lists
 * This is the first bullet
 * This is the second bullet
 1. This step one
@@ -43,12 +43,14 @@ Lists
 1. This step three
 * 1. 1. 1. 
 
+# Image
 The following is the image of a young star:
 ![image](https://github.com/BR2023/Using-Wiki/blob/main/a_young_star.jpg)
 
 The following is a link to my email address, in bold:
 **[babakxgithub@gmail.com](mailto:babakxgithub@gmail.com)**
 
+# Video
 The following is a link to my favorite music (pardon the unpredictable commercials). Can you name the composer?
 <div align="left">
       <a href="https://www.youtube.com/watch?v=94VklvCYx-s">
