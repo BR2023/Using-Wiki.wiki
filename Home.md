@@ -1,4 +1,4 @@
-Welcome to the Using-Wiki wiki!
+Welcome to the GitHub Wiki (Using Wiki) page. This page has a list of useful markups used in Markdown.
 
 The following is a list of a few markups (i.e., for headings (3 levels), etc.) that you can use in your markdown text:
 
@@ -32,9 +32,7 @@ The following is a link to my email address:
 
 The following is a link to my favorite music (pardon the unpredictable commercials). Can you name the composer?
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      <a href="https://www.youtube.com/watch?v=94VklvCYx-s">
+         <img src="https://img.youtube.com/vi/94VklvCYx-s/0.jpg" style="width:100%;">
       </a>
 </div>
-
-
