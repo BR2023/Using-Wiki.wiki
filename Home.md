@@ -36,7 +36,7 @@ The following is the image of a young star:
 ![image](https://github.com/BR2023/Using-Wiki/blob/main/a_young_star.jpg)
 
 The following is a link to my email address:
-[babakxgithub@gmail.com](mailto:babakxgithub@gmail.com)
+**[babakxgithub@gmail.com](mailto:babakxgithub@gmail.com)**
 
 The following is a link to my favorite music (pardon the unpredictable commercials). Can you name the composer?
 <div align="left">
