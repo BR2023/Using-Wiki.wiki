@@ -31,14 +31,6 @@ The following is the syntax for including a
 | col1 text | col2 text | col3 text |
 | col1 text | col2 text | col3 text |
 
-Example of a two-column table in the wiki:
-
-| **Information type** | **Description** |
- --- | ---
-| Concept | Use it to provide conceptual information, answering the question "What is this?" |
-| Task | Use it to provide instructional information, answering the question "How to do this?" |
-| Reference | Use it to provide additional information, such as a table with reference values, or additional information |
-
 # Lists
 * This is the first bullet
 * This is the second bullet
