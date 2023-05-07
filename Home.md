@@ -36,3 +36,24 @@ The following is a link to my favorite music (pardon the unpredictable commercia
          <img src="https://img.youtube.com/vi/94VklvCYx-s/0.jpg" style="width:100%;">
       </a>
 </div>
+
+About HTML <div> Tag
+<html>
+<head>
+<style>
+.myDiv {
+  border: 5px outset red;
+  background-color: lightblue;
+  text-align: center;
+}
+</style>
+</head>
+<body>
+
+<div class="myDiv">
+  <h2>This is a heading in a div element</h2>
+  <p>This is some text in a div element.</p>
+</div>
+
+</body>
+</html>
