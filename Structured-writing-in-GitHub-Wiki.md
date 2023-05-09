@@ -3,7 +3,7 @@
 2. [Overview](#Overview)
 3. [Instructions](#Instructions)
 4. [Templates](#Templates)
-5. [](#)
+5. [Concept](##Concept)
 6. [](#)
 7. [](#)
 -----------------------------------------------------------------------------------
@@ -30,9 +30,9 @@ The following explains each information type in details.
 You can think of a concept as a general information about a subject. For a Concept topic, include the following elements:
 ### &rarr; Summary
 A short overview of the main points of the "conceptual" information.
-### Details
+### &rarr; Details
 The details of the "conceptual" information. The details may include supporting images or videos.
-### Example
+### &rarr; Example
 A specific example of the "conceptual" information to help users better understand the concept.
 ## Task
 TBD
