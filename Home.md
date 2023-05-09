@@ -48,6 +48,7 @@ The following is the syntax for including a link to an email address, in bold:
 **[babakxgithub@gmail.com](mailto:babakxgithub@gmail.com)**
 
 # Video
+**Note:** Markdown application supports and you can embed a video in the Markdown file by copying and pasting the HTML code provided by a video website like YouTube.
 The following is the syntax for including a video (pardon the unpredictable commercials). Can you name the composer?
 <div align="left">
       <a href="https://www.youtube.com/watch?v=94VklvCYx-s">
