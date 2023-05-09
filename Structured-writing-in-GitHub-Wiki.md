@@ -32,7 +32,7 @@ You can think of a concept as a general information about a subject. For a Conce
 A short overview of the main points of the "conceptual" information.
 ### Details
 The details of the "conceptual" information. The details may include supporting images or videos.
-Example
+### Example
 A specific example of the "conceptual" information to help users better understand the concept.
 ## Task
 TBD
