@@ -16,8 +16,8 @@ Use the topics in this template to organize your pages on GitHub.
 5. Publish the UA asset.
 # Templates
 Templates are for uniformity in documents.
-Use the following information types for your document:
-Note: When developing your document, copy one of the information types (templates) from this page, open a new page, paste the information type on the new page, name the page according the to information type, and include content.
+Use the following information types for your document:<br>
+<b>Note</b>: When developing your document, copy one of the information types (templates) from this page, open a new page, paste the information type on the new page, name the page according the to information type, and include content.
 | **Information type** | **Description** |
  --- | ---
 | Concept | Use it to provide conceptual information, answering the question "What is this?" |
