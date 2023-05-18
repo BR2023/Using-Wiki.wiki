@@ -17,13 +17,13 @@ Use the topics in this template to organize your pages on GitHub.
 # Templates
 Templates are for uniformity in documents.
 Use the following information types for your document:
+Note: When developing your document, copy one of the information types (templates) from this page, open a new page, paste the information type on the new page, name the page according the to information type, and include content.
 | **Information type** | **Description** |
  --- | ---
 | Concept | Use it to provide conceptual information, answering the question "What is this?" |
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 The following explains each information type in details.
-Note: When developing your document, copy one of the information types (templates) from this page, open a new page, paste the information type on the new page, name the page according the to information type, and include content.
 ## Concept
 In a concept topic, you must include only an overview, background, or general information about a subject or product. <br>
 For a Concept topic, include the following elements:<br>
